@@ -1,0 +1,8 @@
+{
+  "name": "@ares/fe-client",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@ares/core": "*"
+  }
+}
