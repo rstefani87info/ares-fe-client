@@ -70,6 +70,7 @@ describe("fe/client/src/index.js", () => {
 
       const client = new ARESClient(aReS, settings);
 
+      // eslint-disable-next-line max-nested-callbacks
       assert.throws(() => {
         client.execute();
       }, {
